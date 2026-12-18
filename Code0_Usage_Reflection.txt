@@ -1,0 +1,75 @@
+CODE0 ASSESSMENT – USAGE REFLECTION
+
+Repository: https://github.com/psf/requests
+Tool Under Test: Code0 VS Code Extension
+Extension Version: 2.3.4
+
+--------------------------------------------------
+1. INTRODUCTION
+--------------------------------------------------
+
+I used the Code0 VS Code extension to explore and understand the public GitHub repository psf/requests.
+
+The assessment focused on repository understanding, source-code investigation, dependency analysis, cross-file relationships, and technical explanations.
+
+--------------------------------------------------
+2. EXAMPLES OF CODE0 USAGE
+--------------------------------------------------
+
+Example 1 – Repository Overview
+
+I asked Code0 to explain the repository purpose, folder structure, important files, and architecture.
+
+Result: Code0 provided an overview of the Requests library and its main components.
+
+Example 2 – Source File Investigation
+
+I asked Code0 to explain src/requests/api.py and its important functions.
+
+Result: Code0 explained the API module and its request methods.
+
+Example 3 – Cross-File Investigation
+
+I asked Code0 how api.py, sessions.py, models.py, and adapters.py work together.
+
+Result: Code0 described the relationships between the modules and the request flow.
+
+Example 4 – Dependency Investigation
+
+I asked Code0 to identify the main and optional dependencies.
+
+Result: Code0 listed dependencies and explained their purposes.
+
+Example 5 – Configuration and Error Handling
+
+I asked Code0 about environment variables, proxy settings, SSL verification, timeouts, and exception handling.
+
+Result: Code0 provided explanations of configuration and error-handling behavior.
+
+--------------------------------------------------
+3. INDEPENDENT VERIFICATION
+--------------------------------------------------
+
+I independently checked selected explanations against repository source files and configuration files.
+
+I also checked the test directory structure and Git working tree status.
+
+Not every Code0 response was independently verified, so the results were recorded with appropriate verification status.
+
+--------------------------------------------------
+4. OVERALL EXPERIENCE
+--------------------------------------------------
+
+Code0 helped me understand a large Python repository and locate important files and functions.
+
+It was useful for exploring relationships between modules and understanding technical concepts.
+
+Independent source-code verification was important to check the accuracy of its responses.
+
+--------------------------------------------------
+5. CONCLUSION
+--------------------------------------------------
+
+Overall, Code0 was useful for repository exploration and code understanding.
+
+The assessment improved my understanding of software testing, source-code investigation, and verification of AI-generated technical explanations.

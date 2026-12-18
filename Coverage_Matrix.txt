@@ -1,0 +1,56 @@
+CODE0 ASSESSMENT – SCENARIO COVERAGE MATRIX
+
+Repository: https://github.com/psf/requests
+Tool Under Test: Code0 VS Code Extension
+Extension Version: 2.3.4
+
+------------------------------------------------------------
+1. TEST SCENARIO COVERAGE
+------------------------------------------------------------
+
+Sr. No. | Test Area                         | Test Case IDs
+------------------------------------------------------------
+1       | Repository Understanding          | TC-01
+2       | File and Function Investigation   | TC-02, TC-07, TC-09, TC-10
+3       | Cross-File Investigation          | TC-03
+4       | Dependency Investigation          | TC-04, TC-05
+5       | Repeated Question Consistency     | TC-06
+6       | Exception and Error Handling      | TC-08, TC-16
+7       | Authentication Handling           | TC-11
+8       | Redirect Handling                 | TC-12
+9       | Cookie Handling                   | TC-13
+10      | Proxy Handling                    | TC-14
+11      | SSL and Certificate Verification  | TC-15
+12      | Request Preparation and Headers   | TC-17
+13      | Streaming and File Uploads        | TC-18
+14      | Hooks and Event Handling          | TC-19
+15      | URL Handling and Encoding         | TC-20
+16      | Environment and Configuration     | TC-21
+17      | Logging and Debugging             | TC-22
+18      | Python Compatibility               | TC-23
+19      | Test Suite Structure               | TC-24
+20      | File Modification Behavior        | TC-25
+
+------------------------------------------------------------
+2. COVERAGE SUMMARY
+------------------------------------------------------------
+
+Total Test Cases Attempted: 25
+Unique Test Scenarios: 25
+Selected Repository: psf/requests
+Confirmed Bugs: 0 identified so far
+Test Case Documentation: Prepared
+Screenshot Evidence: Collected
+
+------------------------------------------------------------
+3. VERIFICATION STATUS
+------------------------------------------------------------
+
+TC-01 to TC-19: Independent verification pending.
+TC-20: Source verification performed; some details pending.
+TC-21: Source verification performed; some details pending.
+TC-22: Source verified.
+TC-23: Partially source verified.
+TC-24: Test folder structure verified.
+TC-25: Git working tree status verified.
+

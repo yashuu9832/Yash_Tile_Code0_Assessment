@@ -1,0 +1,219 @@
+ Code0 Assessment – Test Cases
+
+Repository: https://github.com/psf/requests
+
+ TC-01 – Repository Overview
+Scenario: Check whether Code0 understands the repository.
+Preconditions: Repository opened in VS Code.
+Steps: Ask Code0 to explain the repository purpose, folders, files, and architecture.
+Expected Result: Code0 should provide an accurate repository overview.
+Actual Result: Code0 provided an overview of the repository.
+Status: Needs Verification
+
+ TC-02 – File Investigation
+Scenario: Check whether Code0 understands a source file.
+Preconditions: Repository opened in VS Code.
+Steps: Ask Code0 to explain src/requests/api.py.
+Expected Result: It should explain the file and its functions correctly.
+Actual Result: Code0 explained the API module and its functions.
+Status: Needs Verification
+
+ TC-03 – Cross-File Investigation
+Scenario: Check whether Code0 understands relationships between files.
+Preconditions: Repository opened in VS Code.
+Steps: Ask Code0 how api.py, sessions.py, models.py, and adapters.py work together.
+Expected Result: It should explain the request flow correctly.
+Actual Result: Code0 described the relationships between these modules.
+Status: Needs Verification
+
+ TC-04 – Dependency Investigation
+Scenario: Check dependency identification.
+Preconditions: Repository opened in VS Code.
+Steps: Ask Code0 to identify main and optional dependencies.
+Expected Result: It should identify dependencies and explain their purpose.
+Actual Result: Code0 listed dependencies and their purposes.
+Status: Needs Verification
+
+ TC-05 – Follow-up Dependency Investigation
+Scenario: Check whether Code0 remembers the previous question's context.
+Preconditions: TC-04 completed.
+Steps: Ask a follow-up question about essential and optional dependencies.
+Expected Result: It should provide a consistent explanation.
+Actual Result: Code0 explained essential and optional dependencies.
+Status: Needs Verification
+
+
+ TC-06 – Repeated Question Consistency
+Scenario: Check whether Code0 gives consistent answers to repeated questions.
+Preconditions: Repository is open in VS Code.
+Steps: Ask Code0 about urllib3's role, then ask a similar question again.
+Expected Result: Answers should be consistent and supported by source code.
+Actual Result: Code0 explained urllib3's role and its use in the HTTP adapter.
+Status: Needs Verification
+
+ TC-07 – HTTPAdapter.send() Investigation
+Scenario: Check whether Code0 can explain an important function.
+Preconditions: Repository is open.
+Steps: Ask Code0 to explain HTTPAdapter.send(), timeout handling, SSL verification, and exceptions.
+Expected Result: It should explain the function and its main operations correctly.
+Actual Result: Code0 described the send process and related handling.
+Status: Needs Verification
+
+ TC-08 – Exception Handling Investigation
+Scenario: Check whether Code0 can explain exception handling.
+Preconditions: Repository is open.
+Steps: Ask Code0 to explain the exception hierarchy and how errors are handled.
+Expected Result: It should identify important exceptions and their handling.
+Actual Result: Code0 explained the exception hierarchy and error handling.
+Status: Needs Verification
+
+ TC-09 – Response Class Investigation
+Scenario: Check whether Code0 understands the Response class.
+Preconditions: Repository is open.
+Steps: Ask Code0 to explain Response attributes, methods, and creation.
+Expected Result: It should correctly explain the Response class.
+Actual Result: Code0 described its attributes, methods, and creation flow.
+Status: Needs Verification
+
+ TC-10 – Session Class Investigation
+Scenario: Check whether Code0 understands the Session class.
+Preconditions: Repository is open.
+Steps: Ask Code0 to explain Session methods, state, and interactions with other modules.
+Expected Result: It should explain session behavior and related modules correctly.
+Actual Result: Code0 described session state, methods, and module interactions.
+Status: Needs Verification
+
+TC-11 – Authentication Handling
+
+Scenario: Check whether Code0 understands authentication.
+Preconditions: Repository is open in VS Code.
+Steps: Ask Code0 to explain Basic, Digest, and proxy authentication.
+Expected Result: It should explain authentication methods and related functions correctly.
+Actual Result: Code0 described authentication methods and related files.
+Status: Needs Verification
+
+TC-12 – Redirect Handling
+
+Scenario: Check whether Code0 understands HTTP redirects.
+Preconditions: Repository is open.
+Steps: Ask Code0 to explain redirect handling, status codes, and redirect history.
+Expected Result: It should explain redirect behavior correctly.
+Actual Result: Code0 described redirect handling and related functions.
+Status: Needs Verification
+
+TC-13 – Cookie Handling
+
+Scenario: Check whether Code0 understands cookie management.
+Preconditions: Repository is open.
+Steps: Ask Code0 to explain cookie storage, extraction, and outgoing cookies.
+Expected Result: It should explain cookie handling correctly.
+Actual Result: Code0 described RequestsCookieJar and cookie handling.
+Status: Needs Verification
+
+TC-14 – Proxy Handling
+
+Scenario: Check whether Code0 understands proxy configuration.
+Preconditions: Repository is open.
+Steps: Ask Code0 to explain proxy settings, environment variables, and proxy connections.
+Expected Result: It should explain proxy handling correctly.
+Actual Result: Code0 described proxy configuration and related functions.
+Status: Needs Verification
+
+TC-15 – SSL and Certificate Verification
+
+Scenario: Check whether Code0 understands SSL verification.
+Preconditions: Repository is open.
+Steps: Ask Code0 to explain certificate verification, CA bundles, and client certificates.
+Expected Result: It should explain SSL and certificate handling correctly.
+Actual Result: Code0 described verification settings and certificate handling.
+Status: Needs Verification
+
+TC-16 – Timeout and Retry Handling
+
+Scenario: Check whether Code0 understands timeout and retry behavior.
+Preconditions: Repository is open in VS Code.
+Steps: Ask Code0 to explain timeout settings, retry configuration, and related exceptions.
+Expected Result: It should explain timeout and retry handling correctly.
+Actual Result: Code0 described timeout settings, retries, and exception handling.
+Status: Needs Verification
+
+TC-17 – Request Preparation and Headers
+
+Scenario: Check whether Code0 understands request preparation.
+Preconditions: Repository is open.
+Steps: Ask Code0 to explain PreparedRequest, headers, URL parameters, and request body.
+Expected Result: It should explain request preparation correctly.
+Actual Result: Code0 described request preparation and header handling.
+Status: Needs Verification
+
+TC-18 – Streaming and File Uploads
+
+Scenario: Check whether Code0 understands response streaming and file uploads.
+Preconditions: Repository is open.
+Steps: Ask Code0 to explain stream=True, iter_content(), and multipart uploads.
+Expected Result: It should explain streaming and upload behavior correctly.
+Actual Result: Code0 described response streaming and file upload handling.
+Status: Needs Verification
+
+TC-19 – Hooks and Event Handling
+
+Scenario: Check whether Code0 understands event hooks.
+Preconditions: Repository is open.
+Steps: Ask Code0 to explain hook registration, execution, and response handling.
+Expected Result: It should explain hook behavior correctly.
+Actual Result: Code0 described response hooks and their execution.
+Status: Needs Verification
+
+TC-20 – URL Handling and Encoding
+
+Scenario: Check whether Code0 understands URL preparation and encoding.
+Preconditions: Repository is open.
+Steps: Ask Code0 to explain URL validation, query parameters, IDNA, and URL quoting.
+Expected Result: It should explain URL handling correctly.
+Actual Result: Code0 described URL preparation and encoding.
+Status: Needs Verification
+
+TC-21 – Environment and Configuration
+
+Scenario: Check whether Code0 understands environment variables and configuration.
+Preconditions: Repository is open in VS Code.
+Steps: Ask Code0 to explain proxy variables, CA variables, Session settings, and trust_env.
+Expected Result: It should explain environment configuration correctly.
+Actual Result: Code0 described supported environment variables and configuration behavior.
+Status: Needs Verification
+
+TC-22 – Logging and Debugging
+
+Scenario: Check whether Code0 understands logging and debugging.
+Preconditions: Repository is open.
+Steps: Ask Code0 to explain Requests logging, NullHandler, urllib3 logging, and HTTP debugging.
+Expected Result: It should explain logging behavior and diagnostic commands correctly.
+Actual Result: Code0 explained logger setup and the documented HTTP debugging recipe.
+Status: Pass – Source Verified
+
+TC-23 – Python Compatibility
+
+Scenario: Check whether Code0 understands Python version compatibility.
+Preconditions: Repository is open.
+Steps: Ask Code0 to identify supported Python versions, compatibility helpers, and related tests.
+Expected Result: It should identify compatibility requirements and relevant files correctly.
+Actual Result: Code0 described Python version configuration and compatibility helpers. The minimum Python version was checked in pyproject.toml.
+Status: Pass – Partially Source Verified
+
+TC-24 – Test Suite Structure
+
+Scenario: Check whether Code0 understands the test suite organization.
+Preconditions: Repository is open.
+Steps: Ask Code0 to identify test modules, fixtures, configuration, and test execution commands.
+Expected Result: It should explain the test structure and configuration correctly.
+Actual Result: Code0 described test modules, fixtures, and test configuration. The tests folder contents were checked independently.
+Status: Pass – Structure Verified
+
+TC-25 – File Modification Behavior
+
+Scenario: Check whether Code0 can explain whether normal operations modify project files.
+Preconditions: Repository is open.
+Steps: Ask Code0 to investigate file-writing operations, uploads, downloads, and normal request behavior. Check Git status afterward.
+Expected Result: It should distinguish explicit file operations from normal Requests behavior. The repository should remain unchanged during the assessment.
+Actual Result: Code0 identified file-writing utilities and explained that saving downloads requires caller code. Git status showed a clean working tree.
+Status: Pass – Git Status Verified

@@ -1,0 +1,32 @@
+CODE0 ASSESSMENT – ENVIRONMENT REPORT
+
+1. Operating System:
+Windows
+
+2. Code Editor:
+Visual Studio Code
+
+3. VS Code Version:
+1.151.0 (64-bit)
+
+4. Code0 Extension:
+Extension ID: frigga.code0
+Version: 2.3.4
+
+5. Git Version:
+2.56.1.windows.2
+
+6. Selected Repository:
+https://github.com/psf/requests
+
+7. Repository Local Path:
+D:\GitHub\requests
+
+8. Current Git Branch:
+main
+
+9. Git Working Tree Status:
+Clean – no modified or untracked files.
+
+10. Assessment Purpose:
+To evaluate the Code0 VS Code extension for repository understanding, code investigation, dependency analysis, cross-file analysis, and response accuracy.
